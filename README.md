@@ -13,4 +13,7 @@ java -cp "bin;lib\*" App
 
 Server menggunakan port `8080` dan host `127.0.0.1` secara default. Atur `BENGKELIN_WS_HOST` atau `BENGKELIN_WS_PORT` jika konfigurasi lokal berbeda. Aplikasi klien dapat mengatur URL lewat `BENGKELIN_WS_URL`.
 
-Server hanya meneruskan event `product.changed`, `users.changed`, dan `service.changed`; data perubahan tetap diambil melalui API. Dengan begitu, WebSocket tidak menjadi sumber data kedua.
+Server meneruskan event `product.changed`, `users.changed`, `service.changed`,
+`transaction.changed`, `pelanggan.changed`, dan `kendaraan.changed`; data terbaru
+tetap diambil melalui API. Dengan begitu, WebSocket hanya memberi sinyal perubahan,
+bukan menjadi sumber data kedua.

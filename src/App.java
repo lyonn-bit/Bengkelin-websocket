@@ -7,7 +7,7 @@ import java.util.regex.Pattern;
 
 public class App {
     private static final Pattern ALLOWED_EVENT = Pattern.compile(
-            "\"event\"\\s*:\\s*\"(product\\.changed|users\\.changed|service\\.changed|pelanggan\\.changed|kendaraan\\.changed)\""
+            "\"event\"\\s*:\\s*\"(product\\.changed|users\\.changed|service\\.changed|transaction\\.changed|pelanggan\\.changed|kendaraan\\.changed)\""
     );
 
     public static void main(String[] args) throws Exception {
